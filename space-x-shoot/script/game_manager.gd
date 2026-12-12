@@ -1,0 +1,26 @@
+extends Node2D
+
+var score = 0
+
+func _ready():
+	get_tree().paused = true
+	$UI/GameOverPanel.hide()
+	$UI/StartPanel/StartButton.pressed.connect(start)
+	$UI/GameOverPanel/RestartButton.pressed.connect(restart)
+	
+func start():
+		$UI/StartPanel.hide()
+		get_tree().paused = false
+		
+func add_score():
+		score += 20
+		$UI/ScoreLabel.text = "Score: " + str(score)
+		
+func game_over():
+	$UI/GameOverPanel/ResultLabel.text = "Enemy won, player lost"
+	$UI/GameOverPanel.show()
+	get_tree().paused = true
+	
+func restart():
+	get_tree().paused = false
+	get_tree().reload_current_scene()
