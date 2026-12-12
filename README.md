@@ -8,3 +8,4 @@ How to run it: press F5.
 screenshot of game 
 also use left key for left right for right and forward one to shoot
 Screenshot.png
+very small help of Ai taken in identifying my godot version only 
