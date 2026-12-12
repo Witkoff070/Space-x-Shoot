@@ -7,4 +7,5 @@ How to open it: in Godot's Project Manager click Import, pick the project.godot 
 How to run it: press F5.
 screenshot of game 
 Which Godot version to use. Projects can break on a different version, so name yours. Find it in Godot under Help > About.
-Screenshot 2026-12-12 123703.png
+Screenshot.png
+also use left key for left right for right and forward one to shoot
