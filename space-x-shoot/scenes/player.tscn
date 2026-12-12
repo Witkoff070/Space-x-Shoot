@@ -1,0 +1,24 @@
+[gd_scene format=3 uid="uid://dnl7o2fpq5jll"]
+
+[ext_resource type="Script" uid="uid://dwiw2mt8heu76" path="res://script/player.gd" id="1_g2els"]
+[ext_resource type="Texture2D" uid="uid://bjowq6auojlrm" path="res://assets/spacepixels-0.2.0/spacepixels-0.2.0/pixel_ship.png" id="2_g2els"]
+[ext_resource type="PackedScene" uid="uid://gtu7h6eo3rcu" path="res://scenes/bullet.tscn" id="2_qhqgy"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_u8207"]
+size = Vector2(96, 56)
+
+[node name="player" type="CharacterBody2D" unique_id=735796595]
+script = ExtResource("1_g2els")
+bullet_scene = ExtResource("2_qhqgy")
+
+[node name="PixelShip" type="Sprite2D" parent="." unique_id=1579818738]
+position = Vector2(0, 144)
+scale = Vector2(1.1199999, 0.71111095)
+texture = ExtResource("2_g2els")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1212744302]
+position = Vector2(0, 148)
+shape = SubResource("RectangleShape2D_u8207")
+
+[node name="Muzzle" type="Marker2D" parent="." unique_id=567178879]
+position = Vector2(0, 120)

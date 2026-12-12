@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://bvdcj4sxxy37a"]
+
+[ext_resource type="Texture2D" uid="uid://duy4mhqg53q4h" path="res://assets/spacepixels-0.2.0/spacepixels-0.2.0/pixel_ship3_green.png" id="1_7p1mj"]
+[ext_resource type="Script" uid="uid://dbplx76rt2ve7" path="res://script/enemy.gd" id="2_md0e3"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_u8207"]
+size = Vector2(32, 48)
+
+[node name="Area2D" type="Area2D" unique_id=1313508270]
+script = ExtResource("2_md0e3")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1636148525]
+shape = SubResource("RectangleShape2D_u8207")
+
+[node name="PixelShip3Green" type="Sprite2D" parent="." unique_id=746670896]
+position = Vector2(0, 4.000002)
+scale = Vector2(1, 1.7500001)
+texture = ExtResource("1_7p1mj")

@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://gtu7h6eo3rcu"]
+
+[ext_resource type="Texture2D" uid="uid://6gyhaut7t3r6" path="res://assets/spacepixels-0.2.0/spacepixels-0.2.0/pixel_laser_red.png" id="1_mkf8s"]
+[ext_resource type="Script" uid="uid://7v6vlywjwpif" path="res://script/bullet.gd" id="1_y25gk"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_u8207"]
+size = Vector2(20, 32)
+
+[node name="bullet" type="Area2D" unique_id=1876038758]
+script = ExtResource("1_y25gk")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=324234337]
+shape = SubResource("RectangleShape2D_u8207")
+
+[node name="PixelLaserRed" type="Sprite2D" parent="." unique_id=287526492]
+position = Vector2(-1, 1.5)
+scale = Vector2(0.98, 1.0333333)
+texture = ExtResource("1_mkf8s")
