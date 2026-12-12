@@ -19,7 +19,7 @@ loop = true
 script = ExtResource("1_ternb")
 
 [node name="BackgroundSprite" type="Sprite2D" parent="." unique_id=1431579845]
-position = Vector2(200, 296)
+position = Vector2(200, 304)
 scale = Vector2(1, 1.5)
 texture = ExtResource("1_hwd4i")
 
@@ -34,21 +34,34 @@ enemy_scene = ExtResource("5_eaq8r")
 process_mode = 3
 
 [node name="ScoreLabel" type="Label" parent="UI" unique_id=1774192095]
-offset_right = 40.0
-offset_bottom = 23.0
+anchors_preset = -1
+anchor_left = 0.040000003
+anchor_right = 0.080000006
+anchor_bottom = 0.053000003
+offset_left = -16.000002
+offset_top = 72.0
+offset_right = -6.000004
+offset_bottom = 80.2
 text = "0"
 
 [node name="StartPanel" type="VBoxContainer" parent="UI" unique_id=2019205968]
-offset_right = 46.0
-offset_bottom = 40.0
+offset_right = 88.0
+offset_bottom = 32.0
 
 [node name="StartButton" type="Button" parent="UI/StartPanel" unique_id=1393265658]
 layout_mode = 2
 text = "Start"
 
 [node name="GameOverPanel" type="VBoxContainer" parent="UI" unique_id=1049564347]
-offset_right = 40.0
-offset_bottom = 40.0
+anchors_preset = -1
+anchor_left = 0.54
+anchor_top = 0.013
+anchor_right = 0.54
+anchor_bottom = 0.013
+offset_left = -128.00002
+offset_top = -7.8
+offset_right = 111.999985
+offset_bottom = 50.2
 
 [node name="ResultLabel" type="Label" parent="UI/GameOverPanel" unique_id=1696686822]
 layout_mode = 2
@@ -56,6 +69,17 @@ layout_mode = 2
 [node name="RestartButton" type="Button" parent="UI/GameOverPanel" unique_id=55202084]
 layout_mode = 2
 text = "Restart"
+
+[node name="LivesLabel" type="Label" parent="UI" unique_id=1195340858]
+anchors_preset = -1
+anchor_right = 0.040000003
+anchor_bottom = 0.041
+offset_left = 336.0
+offset_top = 24.0
+offset_right = 377.0
+offset_bottom = 48.4
+text = "Lives: 3
+"
 
 [node name="Area2D" type="Area2D" parent="." unique_id=1312673547]
 script = ExtResource("6_q8mjp")
@@ -70,6 +94,7 @@ scale = Vector2(3.0153844, 2.9)
 texture = ExtResource("3_udu3i")
 
 [node name="Music" type="AudioStreamPlayer2D" parent="." unique_id=555734650]
+position = Vector2(-104, 112)
 stream = SubResource("AudioStreamMP3_q8mjp")
 volume_db = -10.261
 autoplay = true
