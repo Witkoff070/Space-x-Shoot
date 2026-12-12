@@ -6,6 +6,5 @@ Credits Backgound music from pixabay (https://pixabay.com/music/solo-piano-leave
 How to open it: in Godot's Project Manager click Import, pick the project.godot file, and click Import & Edit.
 How to run it: press F5.
 screenshot of game 
-Which Godot version to use. Projects can break on a different version, so name yours. Find it in Godot under Help > About.
-Screenshot.png
 also use left key for left right for right and forward one to shoot
+Screenshot.png
